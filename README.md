@@ -39,6 +39,7 @@ In the evolving landscape of Artificial Intelligent and Deep learning, applicati
   - [Huggingface Dataset](https://huggingface.co/datasets/oscar-corpus/OSCAR-2301)
 - **News Paper Scraped Datasets**
 
+  - [BNAD: Bangla News Article Dataset](https://zenodo.org/records/11111869)
   - [Potrika: Large Bangla Newspaper Datasets with Eight Topics and Five Attributes](https://www.kaggle.com/datasets/sabbirhossainujjal/potrika-bangla-newspaper-datasets)
   - [Bangladesh Protidin News Dataset](https://www.kaggle.com/shakirulhasan/bangla-news-datasets-from-bdpratidin)
   - [Bangla Newspaper dataset for topic modeling](https://www.kaggle.com/zshujon/40k-bangla-newspaper-article)
